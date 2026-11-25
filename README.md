@@ -72,7 +72,7 @@ Accredible is a digital credentialing platform for issuing, managing, and verify
 
 Everything profiled for Accredible is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/accredible/](https://apis.io/providers/accredible/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (14)
 
 - [Accredible Analytics API](https://apis.io/apis/accredible/accredible-analytics-api/) — Issuer-level and per-credential engagement analytics.
 - [Accredible Credentials API](https://apis.io/apis/accredible/accredible-credentials-api/) — Issue, retrieve, update, delete, search, and verify digital credentials.
@@ -80,10 +80,14 @@ Everything profiled for Accredible is published on APIs.io rather than in this r
 - [Accredible Designs API](https://apis.io/apis/accredible/accredible-designs-api/) — Reusable visual specifications for rendering badges and certificates.
 - [Accredible Evidence Items API](https://apis.io/apis/accredible/accredible-evidence-items-api/) — Supplemental work samples attached to a credential.
 - [Accredible Groups API](https://apis.io/apis/accredible/accredible-groups-api/) — Course or achievement containers that credentials are issued against.
-- [Accredible Issuer API](https://apis.io/apis/accredible/accredible-issuer-api/) — Issuer account details and API token management.
 - [Accredible References API](https://apis.io/apis/accredible/accredible-references-api/) — Peer, teacher, or manager endorsements attached to a credential.
 - [Accredible SSO API](https://apis.io/apis/accredible/accredible-sso-api/) — Recipient single sign-on link generation.
 - [Accredible Team Members API](https://apis.io/apis/accredible/accredible-team-members-api/) — Administrators and roles within the issuer account.
+- [Accredible Attributes API](https://apis.io/apis/accredible/accredible-attributes-api/) — Attributes provide a way to add information to certificates/emails. A full guide on Attributes can be found here:…
+- [Accredible Collections API](https://apis.io/apis/accredible/accredible-collections-api/) — A Collection is a curated set of groups. To create one, you'll need to provide a collection name, a description, and indicate whether it should be public or…
+- [Accredible Data Exports API](https://apis.io/apis/accredible/accredible-data-exports-api/) — The following endpoints require the `data_exports` feature to be switched on, which is based on your pricing plan.
+- [Accredible Issuers API](https://apis.io/apis/accredible/accredible-issuers-api/) — The Issuers API from Accredible — 1 operation(s) for issuers.
+- [Accredible Skills Frameworks API](https://apis.io/apis/accredible/accredible-skills-frameworks-api/) — A Skills Framework is a structured taxonomy of skills. Accredible maintains external frameworks such as O*NET, ESCO and NACE, and your organization can…
 
 ### Published properties
 
@@ -110,6 +114,12 @@ Postman and Open Collection request collections.
 - [Accredible Analytics References API](https://apis.io/collections/accredible/open-accredible-references-api/)
 - [Accredible Analytics SSO API](https://apis.io/collections/accredible/open-accredible-sso-api/)
 - [Accredible Analytics Team Members API](https://apis.io/collections/accredible/open-accredible-team-members-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Accredible API Rules](https://apis.io/rules/accredible/accredible-rules/)
 
 #### Security (3)
 
@@ -148,18 +158,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.3** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 53.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 50.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 15.5 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 26.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -170,20 +180,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accredible/](https://apis.io/providers/accredible/).
 
