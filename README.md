@@ -115,19 +115,39 @@ Postman and Open Collection request collections.
 - [Accredible Analytics SSO API](https://apis.io/collections/accredible/open-accredible-sso-api/)
 - [Accredible Analytics Team Members API](https://apis.io/collections/accredible/open-accredible-team-members-api/)
 
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Accredible Analytics Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-analytics-api-phrasing-overlay/)
+- [Accredible Attributes Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-attributes-api-phrasing-overlay/)
+- [Accredible Collections Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-collections-api-phrasing-overlay/)
+- [Accredible Credentials Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-credentials-api-phrasing-overlay/)
+- [Accredible Data Exports Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-data-exports-api-phrasing-overlay/)
+- [Accredible Departments Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-departments-api-phrasing-overlay/)
+- [Accredible Designs Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-designs-api-phrasing-overlay/)
+- [Accredible Evidence Items Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-evidence-items-api-phrasing-overlay/)
+- [Accredible Groups Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-groups-api-phrasing-overlay/)
+- [Accredible Issuers Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-issuers-api-phrasing-overlay/)
+- [Accredible References Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-references-api-phrasing-overlay/)
+- [Accredible Skills Frameworks Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-skills-frameworks-api-phrasing-overlay/)
+- [Accredible Sso Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-sso-api-phrasing-overlay/)
+- [Accredible Team Members Api Phrasing Overlay](https://apis.io/overlays/accredible/accredible-team-members-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [Accredible API Rules](https://apis.io/rules/accredible/accredible-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Accredible Authentication](https://apis.io/security/accredible/accredible-authentication/)
 - [Accredible Domain Security](https://apis.io/security/accredible/accredible-domain-security/)
 - [Accredible Trust Center](https://apis.io/security/accredible/accredible-trust-center/)
+- [Accredible Vulnerability Disclosure](https://apis.io/security/accredible/accredible-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -153,23 +173,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.accredible.com)
 - [Documentation](https://docs.api.accredible.com/)
+- [Pricing](https://www.accredible.com/pricing)
+- [Support](https://help.accredible.com/)
 - [Blog](https://www.accredible.com/blog)
+- [Security](https://www.accredible.com/whitehat)
+- [Terms of service](https://www.accredible.com/legal/terms-of-service)
+- [Privacy policy](https://www.accredible.com/privacy-policy/)
 - [GitHub](https://github.com/accredible)
+- [Status](https://status.accredible.com/)
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 25.8** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 50.5 |
-| Contract governance | 13.6 |
-| Operational transparency | 11.9 |
+| Discoverability | 66.1 |
+| Contract quality | 48.1 |
+| Contract governance | 0.0 |
+| Operational transparency | 10.5 |
 | Developer ergonomics | 15.5 |
-| Access clarity | 17.0 |
+| Access clarity | 15.8 |
 
-**Agent readiness 26.8** — agent-aware
+**Agent readiness 27.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -194,12 +220,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accredible/](https://apis.io/providers/accredible/).
 
